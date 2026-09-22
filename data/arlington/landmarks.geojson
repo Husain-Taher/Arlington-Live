@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-att-stadium",
+        "name": "AT&T Stadium",
+        "category": "stadium",
+        "address": "1 AT&T Way, Arlington, TX 76011",
+        "description": "Home of the Dallas Cowboys, world-class entertainment and sports venue",
+        "keywords": ["cowboys", "football", "stadium", "entertainment district"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0928, 32.7473]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-globe-life-field",
+        "name": "Globe Life Field",
+        "category": "stadium",
+        "address": "734 Stadium Dr, Arlington, TX 76011",
+        "description": "Home of the Texas Rangers with retractable roof",
+        "keywords": ["rangers", "baseball", "stadium", "entertainment district"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0825, 32.7475]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-six-flags",
+        "name": "Six Flags Over Texas",
+        "category": "amusement_park",
+        "address": "2201 E Road to Six Flags St, Arlington, TX 76011",
+        "description": "Original 212-acre Six Flags theme park featuring premier rollercoasters",
+        "keywords": ["theme park", "rides", "attraction", "six flags"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0706, 32.7556]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-uta",
+        "name": "University of Texas at Arlington (UTA)",
+        "category": "university",
+        "address": "701 S Nedderman Dr, Arlington, TX 76019",
+        "description": "Comprehensive Carnegie R1 research university serving 40,000+ students",
+        "keywords": ["uta", "college", "university", "campus", "mavericks"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1147, 32.7297]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-downtown-levitt",
+        "name": "Levitt Pavilion / Downtown Arlington",
+        "category": "culture",
+        "address": "100 W Abram St, Arlington, TX 76010",
+        "description": "Cultural heart of downtown Arlington hosting 50+ free concerts annually",
+        "keywords": ["downtown", "levitt", "music", "concerts", "abram"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1082, 32.7358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-river-legacy",
+        "name": "River Legacy Parks",
+        "category": "park",
+        "address": "701 NW Green Oaks Blvd, Arlington, TX 76006",
+        "description": "1,300-acre hardwood forest park along the Trinity River with 8+ miles of trails",
+        "keywords": ["park", "nature", "trails", "river legacy", "biking"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1264, 32.7932]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-memorial-hospital",
+        "name": "Texas Health Arlington Memorial Hospital",
+        "category": "hospital",
+        "address": "800 W Randol Mill Rd, Arlington, TX 76012",
+        "description": "Major full-service acute care regional hospital and trauma center",
+        "keywords": ["hospital", "emergency", "medical", "er", "doctor"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1207, 32.7483]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "landmark-parks-mall",
+        "name": "The Parks Mall at Arlington",
+        "category": "shopping",
+        "address": "3811 S Cooper St, Arlington, TX 76015",
+        "description": "Major regional retail center with over 170 stores, dining and ice rink",
+        "keywords": ["mall", "shopping", "retail", "cooper street", "stores"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1517, 32.6792]
+      }
+    }
+  ]
+}

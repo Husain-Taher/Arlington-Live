@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-001",
+        "name": "Cooper St & UTA Blvd",
+        "intersection_name": "S Cooper St / UTA Blvd",
+        "jurisdiction": "City of Arlington",
+        "cycle_length_sec": 90,
+        "current_phase": "GREEN",
+        "time_in_phase_sec": 24,
+        "phase_confidence": 0.88,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.72},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.72},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.18},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.10}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1152, 32.7314]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-002",
+        "name": "Cooper St & W Abram St",
+        "intersection_name": "S Cooper St / W Abram St",
+        "jurisdiction": "City of Arlington",
+        "cycle_length_sec": 100,
+        "current_phase": "RED",
+        "time_in_phase_sec": 12,
+        "phase_confidence": 0.79,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.25},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.25},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.65},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.65}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1151, 32.7358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-003",
+        "name": "Cooper St & W Division St",
+        "intersection_name": "S Cooper St / W Division St (US 180)",
+        "jurisdiction": "TxDOT / City of Arlington",
+        "cycle_length_sec": 120,
+        "current_phase": "GREEN",
+        "time_in_phase_sec": 42,
+        "phase_confidence": 0.84,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.60},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.60},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.35},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.35}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1150, 32.7397]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-004",
+        "name": "Division St & Center St",
+        "intersection_name": "E Division St / S Center St",
+        "jurisdiction": "City of Arlington",
+        "cycle_length_sec": 90,
+        "current_phase": "GREEN",
+        "time_in_phase_sec": 18,
+        "phase_confidence": 0.76,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "EB", "bearing": 90, "green_prob": 0.70},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.70},
+          {"direction": "NB", "bearing": 0, "green_prob": 0.22},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.22}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.1065, 32.7398]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-005",
+        "name": "Division St & Collins St",
+        "intersection_name": "E Division St / N Collins St (FM 157)",
+        "jurisdiction": "TxDOT / City of Arlington",
+        "cycle_length_sec": 120,
+        "current_phase": "RED",
+        "time_in_phase_sec": 28,
+        "phase_confidence": 0.91,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.30},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.30},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.65},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.65}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0984, 32.7399]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-006",
+        "name": "Collins St & Randol Mill Rd",
+        "intersection_name": "N Collins St / E Randol Mill Rd",
+        "jurisdiction": "City of Arlington",
+        "cycle_length_sec": 110,
+        "current_phase": "GREEN",
+        "time_in_phase_sec": 15,
+        "phase_confidence": 0.82,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.75},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.75},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.20},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.20}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0983, 32.7485]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-007",
+        "name": "AT&T Way & Randol Mill Rd",
+        "intersection_name": "AT&T Way / E Randol Mill Rd",
+        "jurisdiction": "City of Arlington (Event Management Corridor)",
+        "cycle_length_sec": 130,
+        "current_phase": "GREEN",
+        "time_in_phase_sec": 30,
+        "phase_confidence": 0.85,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "EB", "bearing": 90, "green_prob": 0.80},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.80},
+          {"direction": "NB", "bearing": 0, "green_prob": 0.15},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.15}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0928, 32.7486]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SIG-ARL-008",
+        "name": "Collins St & Road to Six Flags",
+        "intersection_name": "N Collins St / Road to Six Flags",
+        "jurisdiction": "City of Arlington",
+        "cycle_length_sec": 100,
+        "current_phase": "RED",
+        "time_in_phase_sec": 19,
+        "phase_confidence": 0.77,
+        "source": "arlington_gis",
+        "truth_state": "PREDICTED",
+        "approaches": [
+          {"direction": "NB", "bearing": 0, "green_prob": 0.35},
+          {"direction": "SB", "bearing": 180, "green_prob": 0.35},
+          {"direction": "EB", "bearing": 90, "green_prob": 0.58},
+          {"direction": "WB", "bearing": 270, "green_prob": 0.58}
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-97.0982, 32.7554]
+      }
+    }
+  ]
+}

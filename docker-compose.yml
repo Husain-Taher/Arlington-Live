@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  # Spatial Database
+  postgis:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: arlington_live
+      POSTGRES_USER: arlington_admin
+      POSTGRES_PASSWORD: arlington_secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U arlington_admin -d arlington_live"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # In-memory message bus & cache
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # FastAPI Backend Modular Monolith
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      - VALHALLA_URL=http://valhalla:8002/route
+      - OSRM_URL=https://router.project-osrm.org/route/v1/driving
+      - REDIS_URL=redis://redis:6379/0
+      - DATABASE_URL=postgresql+asyncpg://arlington_admin:arlington_secret@postgis:5432/arlington_live
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgis
+      - redis
+
+  # Next.js / MapLibre Navigation Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgis_data:
+  redis_data:

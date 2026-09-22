@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route-uta-to-att-fastest",
+        "name": "UTA to AT&T Stadium (Via Division & Collins)",
+        "profile": "fastest",
+        "distance_miles": 3.4,
+        "duration_minutes": 8.5,
+        "traffic_status": "MODERATE",
+        "signal_count": 7,
+        "complexity_score": 0.28,
+        "utility_scores": {
+          "fastest": 94,
+          "easiest": 82,
+          "fewest_intersections": 78,
+          "most_predictable": 88
+        },
+        "steps": [
+          {
+            "instruction": "Head north on S Cooper St toward UTA Blvd",
+            "distance_ft": 600,
+            "maneuver": "depart",
+            "bearing": 0,
+            "road_name": "S Cooper St",
+            "lane_guidance": "Stay in center lane"
+          },
+          {
+            "instruction": "Continue north on S Cooper St past W Abram St",
+            "distance_ft": 1600,
+            "maneuver": "continue",
+            "bearing": 0,
+            "road_name": "S Cooper St",
+            "lane_guidance": "Use right 2 lanes"
+          },
+          {
+            "instruction": "Turn right onto W Division St (US-180 E)",
+            "distance_ft": 1400,
+            "maneuver": "turn_right",
+            "bearing": 90,
+            "road_name": "W Division St",
+            "lane_guidance": "Turn right, then keep left"
+          },
+          {
+            "instruction": "Continue east on Division St through Downtown Arlington",
+            "distance_ft": 2500,
+            "maneuver": "continue",
+            "bearing": 90,
+            "road_name": "E Division St",
+            "lane_guidance": "Use left 2 lanes"
+          },
+          {
+            "instruction": "Turn left onto N Collins St (FM-157 N)",
+            "distance_ft": 800,
+            "maneuver": "turn_left",
+            "bearing": 0,
+            "road_name": "N Collins St",
+            "lane_guidance": "Turn left from dual turn lanes"
+          },
+          {
+            "instruction": "Continue north on N Collins St toward Entertainment District",
+            "distance_ft": 3100,
+            "maneuver": "continue",
+            "bearing": 0,
+            "road_name": "N Collins St",
+            "lane_guidance": "Stay in right 2 lanes"
+          },
+          {
+            "instruction": "Turn right onto E Randol Mill Rd toward AT&T Way",
+            "distance_ft": 1700,
+            "maneuver": "turn_right",
+            "bearing": 90,
+            "road_name": "E Randol Mill Rd",
+            "lane_guidance": "Use right turn lane"
+          },
+          {
+            "instruction": "Turn left onto AT&T Way. Destination will be on the right",
+            "distance_ft": 400,
+            "maneuver": "arrive",
+            "bearing": 0,
+            "road_name": "AT&T Way",
+            "lane_guidance": "Arrive at Gate"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-97.1152, 32.7297],
+          [-97.1152, 32.7314],
+          [-97.1151, 32.7358],
+          [-97.1150, 32.7397],
+          [-97.1065, 32.7398],
+          [-97.0984, 32.7399],
+          [-97.0983, 32.7485],
+          [-97.0928, 32.7486],
+          [-97.0928, 32.7473]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route-uta-to-att-easiest",
+        "name": "UTA to AT&T Stadium (Via Center & Randol Mill - Fewest Turns)",
+        "profile": "easiest",
+        "distance_miles": 3.7,
+        "duration_minutes": 9.8,
+        "traffic_status": "LIGHT",
+        "signal_count": 5,
+        "complexity_score": 0.16,
+        "utility_scores": {
+          "fastest": 86,
+          "easiest": 96,
+          "fewest_intersections": 91,
+          "most_predictable": 94
+        },
+        "steps": [
+          {
+            "instruction": "Head east on UTA Blvd toward S Center St",
+            "distance_ft": 2600,
+            "maneuver": "depart",
+            "bearing": 90,
+            "road_name": "UTA Blvd",
+            "lane_guidance": "Center lane"
+          },
+          {
+            "instruction": "Turn left onto S Center St",
+            "distance_ft": 3200,
+            "maneuver": "turn_left",
+            "bearing": 0,
+            "road_name": "S Center St",
+            "lane_guidance": "Keep straight through Abram"
+          },
+          {
+            "instruction": "Turn right onto E Randol Mill Rd",
+            "distance_ft": 4200,
+            "maneuver": "turn_right",
+            "bearing": 90,
+            "road_name": "E Randol Mill Rd",
+            "lane_guidance": "Wide boulevard, keep in center lane"
+          },
+          {
+            "instruction": "Turn left onto AT&T Way. Destination is on your right",
+            "distance_ft": 400,
+            "maneuver": "arrive",
+            "bearing": 0,
+            "road_name": "AT&T Way",
+            "lane_guidance": "Arrive at Gate"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-97.1147, 32.7297],
+          [-97.1065, 32.7297],
+          [-97.1065, 32.7358],
+          [-97.1065, 32.7398],
+          [-97.1065, 32.7484],
+          [-97.0983, 32.7485],
+          [-97.0928, 32.7486],
+          [-97.0928, 32.7473]
+        ]
+      }
+    }
+  ]
+}
