@@ -82,10 +82,10 @@ flowchart TD
     FRESH --> ROUTER
     FRESH --> BLD_PROV
 
-    SIG_MDL -->|LiveDataEnvelope[SignalValue]| STORE
-    ROUTER -->|LiveDataEnvelope[RouteValue]| STORE
+    SIG_MDL -->|"LiveDataEnvelope[SignalValue]"| STORE
+    ROUTER -->|"LiveDataEnvelope[RouteValue]"| STORE
     BLD_PROV -->|GeoJSON FeatureCollection| CANVAS
-    REG -->|DataSourceInfo[]| HEALTH_UI
+    REG -->|"DataSourceInfo[]"| HEALTH_UI
 
     STORE --> CANVAS
     STORE --> HUD
